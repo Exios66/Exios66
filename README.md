@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  M.S. candidate in Psychology: Data Science in Human Behavior at UW–Madison.
+  M.S. in Psychology: Data Science in Human Behavior at UW–Madison.
 </p>
 
 ---
